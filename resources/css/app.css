@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+@import '../../vendor/livewire/flux/dist/flux.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../vendor/livewire/flux/stubs/**/*.blade.php';
+@source '../../vendor/livewire/flux/src/**/*.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --font-sans: 'Jost', 'DM Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-blush-50: #FDF3F5;
+    --color-blush-100: #FCE8EC;
+    --color-blush: #F9D5DC;
+    --color-blush-200: #F9D5DC;
+    --color-blush-300: #F4B8C5;
+    --color-blush-400: #EB9BAE;
+    --color-blush-500: #D4768A;
+
+    --color-espresso-50: #F7F3F1;
+    --color-espresso-100: #ECE3DF;
+    --color-espresso-200: #D7C6BE;
+    --color-espresso-300: #A47B6B;
+    --color-espresso-400: #7B5B4E;
+    --color-espresso-500: #5A3E36;
+    --color-espresso-600: #4C332C;
+    --color-espresso: #3B2620;
+    --color-espresso-800: #3B2620;
+    --color-espresso-900: #2D1D18;
+    --color-espresso-950: #1F1310;
+
+    --color-cream-50: #FFFDFB;
+    --color-cream: #FFF8F3;
+    --color-cream-100: #FFF8F3;
+    --color-cream-200: #F8ECE3;
+    --color-cream-300: #EEDBCC;
+
+    --color-rose: #D4768A;
+    --color-rose-hover: #BF6075;
+    --color-rose-soft: #F9E5EA;
+
+    --color-mocha: #A47B6B;
+    --color-mocha-light: #D9C3B9;
+
+    --shadow-boutique: 0 12px 32px -12px rgba(59, 38, 32, 0.08), 0 4px 12px -4px rgba(212, 118, 138, 0.10);
+    --shadow-card: 0 4px 20px -6px rgba(59, 38, 32, 0.06), 0 2px 8px -2px rgba(212, 118, 138, 0.06);
+}
+
+@layer base {
+    html {
+        font-family: var(--font-sans);
+        background-color: var(--color-cream);
+        color: var(--color-espresso);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-editorial {
+        font-family: var(--font-serif);
+    }
+}
+
+[x-cloak] {
+    display: none !important;
+}
