@@ -26,7 +26,7 @@
                 required
                 autofocus
                 autocomplete="name"
-                placeholder="Mis. Nadia Kirana"
+                placeholder="Mis. Aura Putri Zulaikha"
                 class="w-full rounded-xl border border-mocha/25 bg-cream-50 px-4 py-3 text-sm text-espresso placeholder:text-mocha/50 transition focus:border-rose focus:bg-white focus:outline-none focus:ring-2 focus:ring-blush/60"
             >
             @error('name')

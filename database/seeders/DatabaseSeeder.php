@@ -20,7 +20,7 @@ class DatabaseSeeder extends Seeder
         User::query()->updateOrCreate(
             ['email' => 'admin@rumahsinggah.id'],
             [
-                'name' => 'Nadia Kirana',
+                'name' => 'Aura Putri Zulaikha',
                 'password' => Hash::make('password123'),
                 'email_verified_at' => now(),
             ]
